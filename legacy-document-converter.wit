@@ -1,0 +1,15 @@
+package example:converter;
+
+interface operations {
+    record convert-result {
+        bytes: list<u8>,
+        content-type: string,
+        file-name: string,
+    }
+
+    convert: func(input-file-name: string, input-bytes: list<u8>) -> convert-result;
+}
+
+world library {
+  export operations;
+}
